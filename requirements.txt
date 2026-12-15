@@ -1,0 +1,2 @@
+# Opsional: kompresi zstd (tanpa ini program otomatis memakai zlib)
+zstandard>=0.22

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.log
+*.pem
+nohup.out
+
+# Daftar aturan pihak ketiga (periksa lisensinya sebelum disertakan)
+aturan/*.txt
+
+# Pustaka kodek hasil kompilasi
+libkodek.*
+kodek.dll
+*.so
+*.dylib
